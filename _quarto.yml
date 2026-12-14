@@ -1,6 +1,6 @@
 project:
   type: book
-
+  
 book:
   title: "Grounded: Klimaat, Bodem en Data: werken met R"
   author:   
@@ -33,7 +33,9 @@ format:
     theme:
       - cosmo
       - brand
-  pdf:
-    documentclass: scrreprt
+  #pdf:
+  #  documentclass: book
+  #  toc: true
+  #  number-sections: true
+  #  prefer-html: true
 
-editor: visual
