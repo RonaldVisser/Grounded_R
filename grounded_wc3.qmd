@@ -17,15 +17,15 @@ Maak ook een nieuw script aan om in te werken en sla deze op in de projectmap. Z
 
 We laden weer een aantal benodigde bibliotheken. Daat zitten enkele nieuwe bij, die je dus moet installeren. We gebruiken in dit werkcollege:
 
--   pdokr [@Eisma2026]: voor het vinden en inlezen van data vanuit PDOK, inclusief BRO
+- pdokr [@Eisma2026]: voor het vinden en inlezen van data vanuit PDOK, inclusief BRO
 
--   dplyr [@wickham2023]: voor het bewerken van tabulaire data (`tibble`)
+- dplyr [@wickham2023]: voor het bewerken van tabulaire data (`tibble`)
 
--   tmap [@tennekes2018]: voor het maken van kaarten
+- tmap [@tennekes2018]: voor het maken van kaarten
 
--   sf [@pebesma2018; @pebesma]; voor het werken met ruimtelijke data
+- sf [@pebesma2018; @pebesma]; voor het werken met ruimtelijke data
 
--   ggplot [@wickham2016]: voor het maken van grafieken
+- ggplot [@wickham2016]: voor het maken van grafieken
 
 Als je grafieken moet maken, zorg dan dat je de juiste bibliotheken laadt! Je hebt er in de voorgaande lessen met een aantal leren werken
 
@@ -206,8 +206,8 @@ We hebben nu een aantal datasets gebruikt, maar gaan nu zelf op zoek naar data o
 
 Je kunt zelf met de volgende functies zoeken naar datasets en/of layers:
 
--   `pdok_search_datasets("datasetnaam")` zoeken naar datasets in PDOK.
--   `pdok_search_layers("kadaster/brt-top10nl")` gebruik je om lagen in een dataset te zoeken. In het voorbeeld zoek je naar lagen in de dataset `kadaster/brt-top10nl`
+- `pdok_search_datasets("datasetnaam")` zoeken naar datasets in PDOK.
+- `pdok_search_layers("kadaster/brt-top10nl")` gebruik je om lagen in een dataset te zoeken. In het voorbeeld zoek je naar lagen in de dataset `kadaster/brt-top10nl`
 
 Uiteraard kun je de resultaten opslaan in een aparte data.frame of tibble, zodat je makkelijker kunt zoeken dan in de console.
 :::
@@ -215,13 +215,13 @@ Uiteraard kun je de resultaten opslaan in een aparte data.frame of tibble, zodat
 We hebben in het vorige college gebruik gemaakt van grondwaterstanden. Die staan ook in de BRO en kun je ook via PDOK vinden. Met de onderstaande code vinden we datasets over grondwater
 
 ```{r}
-pdok_search_datasets("grondwater")
+pdok_search_datasets("grondwatermonitor")
 ```
 
 Dat levert echter heel veel data op. De kolom met `id` is belangrijk voor de naam. We kunnen meteen in de vraag deze kolom opvragen door de onderstaande code
 
 ```{r}
-pdok_search_datasets("grondwater")$id
+pdok_search_datasets("grondwatermonitor")$id
 ```
 
 We weten nu dat het gaat om de dataset: "tno/bro-grondwatermonitoring-in-samenhang-karakteristieken". We kunnen met de functie 'pdok_list_layers()\` een overzicht krijgen van alle lagen
@@ -459,12 +459,12 @@ tm_basemap(pdok_basemap("grijs")) +
 
 Je hebt in deze les geleerd om
 
--   data uit PDOK te zoeken
+- data uit PDOK te zoeken
 
--   lagen uit PDOK in R in te laden
+- lagen uit PDOK in R in te laden
 
--   met loops te werken
+- met loops te werken
 
--   ruimtelijke bewerkingen uit te voeren
+- ruimtelijke bewerkingen uit te voeren
 
--   een start te maken met ruimtelijke analyses.
+- een start te maken met ruimtelijke analyses.
