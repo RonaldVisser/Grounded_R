@@ -241,7 +241,7 @@ pdok_list_layers("tno/bro-grondwatermonitoring-in-samenhang-karakteristieken")
 Een van de handige dingen van R is dat je ook functies kunt combineren en daarmee het aantal regels verminderen. Daarnaast schrijven we nu de resultaten weg in gw_lagen, wat ons de mogelijkheid geeft om meer informatie te lezen over de lagen:
 
 ```{r}
-gw_lagen <- pdok_list_layers(pdok_search_datasets("grondwater")$id)
+gw_lagen <- pdok_list_layers(pdok_search_datasets("grondwatermonitor")$id)
 ```
 
 De inhoud van deze tabel staat hieronder
