@@ -255,7 +255,7 @@ Zoals je ziet is er veel data beschikbaar over grondwater, zoals de kwaliteit en
 Een snel overzicht van de namen van de lagen vind je met de onderstaande code
 
 ```{r}
-pdok_list_layers(pdok_search_datasets("grondwater")$id)$layer
+pdok_list_layers(pdok_search_datasets("grondwatermonitor")$id)$layer
 ```
 
 Stel dat we nu alle grondwaterstanden binnen de binnenstad van delft willen hebben, kunnen we dat eenvoudig opvragen door deze data uit PDOK te halen met de onderstaande, waarbij we filteren op basis van het gebied van de binnenstad van Delft.
